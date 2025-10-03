@@ -1,0 +1,5 @@
+{
+  "name": "Copy of WhatsApp Modern Clone",
+  "description": "A modern and clean UI clone of the WhatsApp mobile application, built with React and Tailwind CSS. It features chat, status, and call screens, along with theme customization including a dark mode.",
+  "requestFramePermissions": []
+}
